@@ -1,0 +1,29 @@
+# Тестирование этапа 4 - Основные команды
+echo "=== Тест команды ls ==="
+ls
+ls /home
+ls /etc
+ls /nonexistent
+
+echo "=== Тест команды cd ==="
+cd /home
+ls
+cd /etc
+ls
+cd /nonexistent
+cd ~
+ls
+
+echo "=== Тест команды uptime ==="
+uptime
+
+echo "=== Тест команды head ==="
+head /home/user/document.txt
+head -n 5 /var/log/system.log
+head /nonexistent/file.txt
+
+echo "=== Комбинация команд ==="
+cd /var
+ls
+head -n 3 log/system.log
+cd ~

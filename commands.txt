@@ -1,0 +1,6 @@
+# Тестовый скрипт для эмулятора
+ls -la
+cd $HOME
+ls
+vfs-save /backup/vfs_backup
+exit

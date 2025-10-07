@@ -1,0 +1,42 @@
+# Полный тест всех этапов (4 и 5)
+echo "=== ЭТАП 4: Основные команды ==="
+
+echo "1. Тестирование ls:"
+ls
+ls /home
+ls /var
+
+echo "2. Тестирование cd:"
+cd /etc
+pwd
+cd ~
+pwd
+
+echo "3. Тестирование uptime:"
+uptime
+
+echo "4. Тестирование head:"
+head /home/student/document.txt
+head -n 3 /var/log/system.log
+
+echo "=== ЭТАП 5: Дополнительные команды ==="
+
+echo "5. Тестирование chown:"
+ls -la /home/student/file1.txt
+chown root /home/student/file1.txt
+ls -la /home/student/file1.txt
+chown student /home/student/file1.txt
+
+echo "6. Тестирование VFS:"
+vfs-save ./vfs_backup
+
+echo "7. Тестирование ошибок:"
+ls /nonexistent_dir
+cd /invalid_path
+head /no_such_file
+chown
+chown root
+chown root /nonexistent
+
+echo "=== ТЕСТ ЗАВЕРШЕН ==="
+uptime

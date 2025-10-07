@@ -1,0 +1,21 @@
+# Тестирование этапа 5 - Дополнительные команды
+echo "=== Тест команды chown ==="
+ls -la /home/student/
+chown root /home/student/file1.txt
+ls -la /home/student/
+chown admin /home/student/file1.txt
+ls -la /home/student/
+
+echo "=== Тест chown на несуществующем файле ==="
+chown root /nonexistent/file.txt
+
+echo "=== Тест с недостаточными аргументами ==="
+chown
+chown root
+
+echo "=== Комплексный тест ==="
+cd /home/student
+ls
+head -n 2 document.txt
+chown student document.txt
+uptime
